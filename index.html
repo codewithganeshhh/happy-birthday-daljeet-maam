@@ -4,272 +4,210 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Happy Birthday Mrs. Daljeet Paul — From PaulTech Team</title>
-<meta name="description" content="A birthday surprise for our HR Manager, Mrs. Daljeet Paul, from the PaulTech Team.">
+<meta name="description" content="A premium 3D birthday surprise for our HR Manager, Mrs. Daljeet Paul, from the PaulTech Team.">
 <meta property="og:title" content="Happy Birthday Mrs. Daljeet Paul">
 <meta property="og:description" content="A special birthday surprise from the PaulTech Team.">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{
+  colors:{wine:'#4a1220',wine2:'#641a2c',gold:'#b98a2f',gold2:'#d9b45c',goldp:'#e9d5a1',ivory:'#f6efe1',muted:'#cdbfa4',ink:'#14100e'},
+  fontFamily:{serif:['Didot','Playfair Display','Bodoni MT','Georgia','serif'],
+              sans:['Avenir Next','Segoe UI','Helvetica','Arial','sans-serif']}
+}}}
+</script>
 <style>
-  :root{
-    --wine:#4a1220; --wine2:#641a2c; --gold:#b98a2f; --gold2:#d9b45c; --goldp:#e9d5a1;
-    --ivory:#f6efe1; --muted:#cdbfa4;
-    --serif:"Didot","Playfair Display","Bodoni MT",Georgia,serif;
-    --sans:"Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;
-  }
   *{-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:smooth}
-  body{
-    font-family:var(--serif);color:var(--ivory);overflow-x:hidden;min-height:100vh;
-    background:
-      radial-gradient(1000px 560px at 50% -10%,rgba(185,138,47,.22),transparent 62%),
-      radial-gradient(760px 520px at 110% 110%,rgba(100,26,44,.45),transparent 62%),
-      linear-gradient(172deg,#1d0f14,#2c101b 45%,#14100e);
-  }
+  body{overflow-x:hidden;background:
+    radial-gradient(1000px 560px at 50% -10%,rgba(185,138,47,.24),transparent 62%),
+    radial-gradient(760px 520px at 112% 108%,rgba(100,26,44,.5),transparent 62%),
+    linear-gradient(172deg,#1d0f14,#2c101b 45%,#14100e)}
   body:before{content:"";position:fixed;inset:10px;border:1px solid rgba(185,138,47,.35);pointer-events:none;z-index:40}
   body:after{content:"";position:fixed;inset:16px;border:1px solid rgba(185,138,47,.15);pointer-events:none;z-index:40}
-  #confetti{position:fixed;inset:0;pointer-events:none;z-index:70}
-  .sparkle{position:fixed;width:5px;height:5px;border-radius:50%;background:var(--goldp);
-    pointer-events:none;z-index:1;opacity:.0;box-shadow:0 0 10px 2px rgba(217,180,92,.8)}
-
-  /* Opener */
+  .gold-text{background:linear-gradient(180deg,#fbf3dd,#e9d5a1 38%,#d9b45c 66%,#8a641d);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .glass{background:linear-gradient(165deg,rgba(246,239,225,.09),rgba(246,239,225,.03));
+    border:1px solid rgba(185,138,47,.45);backdrop-filter:blur(10px)}
+  .btn-gold{font-family:"Avenir Next","Segoe UI",sans-serif;font-size:12px;letter-spacing:2.6px;
+    text-transform:uppercase;font-weight:700;color:#241a08;border:1px solid #e9d5a1;border-radius:2px;
+    padding:16px 34px;background:linear-gradient(90deg,#b98a2f,#e9d5a1,#b98a2f);
+    box-shadow:0 14px 30px rgba(185,138,47,.32);transition:transform .25s}
+  .btn-gold:hover{transform:translateY(-2px)}
+  .btn-ghost{font-family:"Avenir Next","Segoe UI",sans-serif;font-size:12px;letter-spacing:2.6px;
+    text-transform:uppercase;font-weight:700;color:#f6efe1;background:transparent;
+    border:1px solid rgba(185,138,47,.8);border-radius:2px;padding:16px 30px;transition:all .25s}
+  .btn-ghost:hover{color:#e9d5a1;border-color:#e9d5a1}
   #opener{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;
     text-align:center;padding:26px;transition:opacity .9s ease,visibility .9s;
-    background:radial-gradient(820px 520px at 50% 26%,rgba(185,138,47,.20),transparent 60%),
+    background:radial-gradient(820px 520px at 50% 26%,rgba(185,138,47,.22),transparent 60%),
                linear-gradient(172deg,#1d0f14,#2c101b 55%,#14100e)}
   #opener.gone{opacity:0;visibility:hidden}
-  #opener .logo-img{width:min(380px,84vw);margin-bottom:34px}
   .envelope{width:min(322px,82vw);aspect-ratio:1.52;position:relative;cursor:pointer;
     filter:drop-shadow(0 28px 42px rgba(0,0,0,.6))}
   .env-body{position:absolute;inset:0;border-radius:6px;overflow:hidden;
-    background:linear-gradient(150deg,var(--wine2),var(--wine) 70%);border:1px solid var(--gold)}
+    background:linear-gradient(150deg,#641a2c,#4a1220 70%);border:1px solid #b98a2f}
   .env-body:before{content:"";position:absolute;inset:9px;border:1px solid rgba(217,180,92,.5)}
   .env-body:after{content:"";position:absolute;inset:0;
     background:linear-gradient(to top right,transparent 49.5%,rgba(217,180,92,.45) 50%,transparent 50.5%),
                linear-gradient(to top left,transparent 49.5%,rgba(217,180,92,.45) 50%,transparent 50.5%)}
   .env-flap{position:absolute;left:0;right:0;top:0;height:52%;z-index:2;transform-origin:top;transition:transform .8s ease;
-    background:linear-gradient(180deg,#77233a,var(--wine));clip-path:polygon(0 0,100% 0,50% 100%)}
+    background:linear-gradient(180deg,#77233a,#4a1220);clip-path:polygon(0 0,100% 0,50% 100%)}
   .envelope.open .env-flap{transform:rotateX(180deg)}
   .seal{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);z-index:3;width:70px;height:70px;border-radius:50%;
     display:flex;align-items:center;justify-content:center;font-size:25px;font-style:italic;color:#3a2405;
-    background:radial-gradient(circle at 35% 30%,#f3dfa9,var(--gold2) 55%,#8a641d);
+    background:radial-gradient(circle at 35% 30%,#f3dfa9,#d9b45c 55%,#8a641d);
     box-shadow:0 10px 22px rgba(0,0,0,.5),inset 0 0 0 3px rgba(246,239,225,.5);transition:transform .5s}
   .envelope.open .seal{transform:translate(-50%,-50%) scale(0)}
-  #opener h2{margin-top:36px;font-size:clamp(27px,6vw,40px);font-weight:500}
-  #opener h2 em{color:var(--goldp)}
-  #opener p{margin-top:12px;font-family:var(--sans);font-size:11px;letter-spacing:4.5px;text-transform:uppercase;color:var(--muted)}
-  .btn-gold{font-family:var(--sans);font-size:12px;letter-spacing:2.6px;text-transform:uppercase;font-weight:700;
-    color:#241a08;background:linear-gradient(90deg,var(--gold),var(--goldp),var(--gold));
-    border:1px solid var(--goldp);border-radius:2px;padding:16px 34px;
-    box-shadow:0 14px 30px rgba(185,138,47,.32)}
-  .btn-gold:hover,.btn-gold:focus{color:#241a08;transform:translateY(-2px)}
-  .btn-outline-gold{font-family:var(--sans);font-size:12px;letter-spacing:2.6px;text-transform:uppercase;font-weight:700;
-    color:var(--ivory);background:transparent;border:1px solid rgba(185,138,47,.8);border-radius:2px;padding:16px 30px}
-  .btn-outline-gold:hover{color:var(--goldp);border-color:var(--goldp)}
-
-  main{position:relative;z-index:2;opacity:0;transition:opacity 1s ease .2s}
+  main{opacity:0;transition:opacity 1s ease .2s}
   body.opened main{opacity:1}
-  .logo-img{width:min(430px,86vw);height:auto}
-  .rule{display:flex;align-items:center;gap:16px;justify-content:center;max-width:460px;margin:32px auto 0}
-  .rule:before,.rule:after{content:"";height:1px;flex:1}
-  .rule:before{background:linear-gradient(90deg,transparent,var(--gold))}
-  .rule:after{background:linear-gradient(90deg,var(--gold),transparent)}
-  .rule i{width:7px;height:7px;background:var(--gold2);transform:rotate(45deg)}
-  .kicker{font-family:var(--sans);font-size:11px;letter-spacing:6px;text-transform:uppercase;color:var(--goldp);margin-top:28px}
-  h1.display{font-size:clamp(52px,13vw,108px);line-height:1.02;font-weight:500;margin-top:14px;
-    background:linear-gradient(180deg,#fbf3dd,var(--goldp) 38%,var(--gold2) 66%,#8a641d);
-    -webkit-background-clip:text;background-clip:text;color:transparent}
-  .for{font-style:italic;font-size:clamp(19px,4.6vw,25px);color:var(--muted);margin-top:18px}
-  .name{font-size:clamp(38px,9.5vw,70px);color:#fff;font-weight:500;line-height:1.12;
-    text-shadow:0 6px 26px rgba(0,0,0,.55)}
-  .role{display:inline-block;margin-top:20px;font-family:var(--sans);font-size:11px;letter-spacing:4.5px;
-    text-transform:uppercase;color:var(--goldp);
-    border-top:1px solid rgba(185,138,47,.7);border-bottom:1px solid rgba(185,138,47,.7);padding:11px 8px}
-  .wish{max-width:640px;margin:28px auto 0;font-size:clamp(17px,4.2vw,21px);line-height:1.75;color:#e7dcc4;font-style:italic}
-  .wish b{color:var(--goldp);font-weight:500}
-
-  /* Rotating cake stage */
-  .stage{position:relative;width:min(430px,92vw);margin:58px auto 0;perspective:1100px}
-  .glow{position:absolute;left:50%;top:46%;width:135%;aspect-ratio:1;transform:translate(-50%,-50%);
-    background:radial-gradient(circle,rgba(217,180,92,.22),transparent 62%);pointer-events:none}
-  .cake-spin{position:relative;transform-style:preserve-3d;will-change:transform;cursor:pointer}
-  .balloon{position:absolute;width:56px;height:71px;z-index:4;
-    border-radius:50% 50% 50% 50%/55% 55% 45% 45%;
-    box-shadow:inset -11px -9px 20px rgba(0,0,0,.3),inset 9px 11px 18px rgba(255,255,255,.3)}
-  .balloon:after{content:"";position:absolute;left:50%;top:100%;width:1px;height:68px;
-    background:linear-gradient(180deg,rgba(246,239,225,.65),transparent)}
-  .b1{left:-4px;top:-34px;background:radial-gradient(circle at 32% 28%,#a8455e,#641a2c 64%,#3d0e1a)}
-  .b2{right:-4px;top:-48px;background:radial-gradient(circle at 32% 28%,#eed9a4,#b98a2f 64%,#77561a)}
-  .b3{left:28px;top:70px;width:43px;height:54px;background:radial-gradient(circle at 32% 28%,#f3e7cf,#cdbfa4 64%,#8d7c5c)}
-  .b4{right:28px;top:84px;width:43px;height:54px;background:radial-gradient(circle at 32% 28%,#8a3a4e,#4a1220 64%,#2c0a13)}
-  .candles{display:flex;justify-content:center;gap:32px;position:relative;z-index:3;margin-bottom:-3px}
-  .candle{width:13px;height:56px;border-radius:4px;position:relative;cursor:pointer;
-    background:repeating-linear-gradient(45deg,var(--ivory) 0 7px,#8a641d 7px 14px);
-    box-shadow:inset -3px 0 5px rgba(0,0,0,.25)}
-  .flame{position:absolute;left:50%;top:-27px;transform:translateX(-50%);width:16px;height:27px;
-    background:radial-gradient(circle at 50% 78%,#fff8d6 0 22%,#ffd23e 45%,#ff8a00 78%,rgba(255,90,0,0) 100%);
-    border-radius:50% 50% 50% 50%/62% 62% 38% 38%;transform-origin:50% 100%;
-    animation:flick .32s ease-in-out infinite alternate;filter:drop-shadow(0 0 13px rgba(255,180,0,.95));
-    transition:opacity .35s,transform .35s}
-  @keyframes flick{from{transform:translateX(-52%) rotate(-3.5deg) scaleY(.94)}to{transform:translateX(-48%) rotate(3.5deg) scaleY(1.07)}}
-  .candle.out .flame{opacity:0;transform:translateX(-50%) scale(.2)}
-  .tier{margin:0 auto;position:relative;border-radius:8px;
-    box-shadow:inset -14px 0 26px rgba(0,0,0,.26),inset 12px 0 22px rgba(255,255,255,.13),0 18px 32px rgba(0,0,0,.45)}
-  .tier:before{content:"";position:absolute;left:0;right:0;top:0;height:22px;border-radius:8px 8px 50% 50%/8px 8px 15px 15px;
-    background:radial-gradient(circle at 12% 0,var(--ivory) 0 14px,transparent 15px),
-               radial-gradient(circle at 32% 0,var(--ivory) 0 18px,transparent 19px),
-               radial-gradient(circle at 54% 0,var(--ivory) 0 13px,transparent 14px),
-               radial-gradient(circle at 74% 0,var(--ivory) 0 18px,transparent 19px),
-               radial-gradient(circle at 92% 0,var(--ivory) 0 13px,transparent 14px),
-               linear-gradient(var(--ivory),var(--ivory));
-    background-size:100% 22px;background-repeat:no-repeat}
-  .t1{width:55%;height:72px;background:linear-gradient(180deg,#77233a,#4a1220);z-index:2}
-  .t2{width:76%;height:84px;background:linear-gradient(180deg,#3a2c22,#241a12);margin-top:-5px}
-  .t3{width:97%;height:96px;background:linear-gradient(180deg,#571c2d,#33101b);margin-top:-5px}
-  .trim{position:absolute;left:14px;right:14px;bottom:13px;height:1px;background:rgba(217,180,92,.75)}
-  .trim:before{content:"";position:absolute;left:0;right:0;top:-7px;height:1px;background:rgba(217,180,92,.35)}
-  .plate{width:112%;height:24px;margin:9px 0 0 -6%;border-radius:50%;
-    background:radial-gradient(ellipse at 50% 38%,#fbf3dd,#b98a2f 58%,#6e5218);box-shadow:0 22px 36px rgba(0,0,0,.55)}
-  .cake-shadow{width:72%;height:26px;margin:14px auto 0;border-radius:50%;
-    background:radial-gradient(ellipse,rgba(0,0,0,.55),transparent 70%)}
-  .cake-hint{font-family:var(--sans);font-size:11px;letter-spacing:3.5px;text-transform:uppercase;color:var(--muted);margin-top:20px}
-  #wishMsg{min-height:36px;margin-top:12px;font-size:clamp(20px,5vw,26px);color:var(--goldp);font-style:italic;opacity:0}
   .reveal{opacity:0}
-
-  .wishes-head{font-family:var(--sans);font-size:11px;letter-spacing:6px;text-transform:uppercase;color:var(--goldp)}
-  .wish-card{height:100%;background:linear-gradient(165deg,rgba(44,16,27,.92),rgba(29,15,20,.92));
-    border:1px solid rgba(185,138,47,.45);border-radius:4px;padding:38px 28px 34px;text-align:center;
-    transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
-  .wish-card:hover{transform:translateY(-8px);border-color:var(--goldp);box-shadow:0 24px 44px rgba(0,0,0,.45)}
-  .wish-card .num{font-style:italic;font-size:17px;color:var(--gold2);letter-spacing:2px}
-  .wish-card h3{margin-top:16px;font-size:25px;font-weight:500;color:var(--ivory)}
-  .wish-card .line{width:38px;height:1px;background:var(--gold);margin:18px auto}
-  .wish-card p{font-size:16px;line-height:1.72;color:#dccfb2;font-style:italic;margin:0}
-  .from .with{font-style:italic;font-size:20px;color:var(--muted)}
-  .from .team{font-size:clamp(32px,8vw,52px);color:#fff;font-weight:500}
-  .from .team b{color:var(--goldp);font-weight:500}
-  footer{font-family:var(--sans);font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(205,191,164,.6)}
-  @media(max-width:575.98px){
+  .marquee{overflow:hidden;white-space:nowrap;border-top:1px solid rgba(185,138,47,.4);
+    border-bottom:1px solid rgba(185,138,47,.4);padding:14px 0}
+  .marquee-track{display:inline-block;animation:marquee 26s linear infinite}
+  @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  #cakeWrap{position:relative;height:min(520px,118vw);touch-action:pan-y;cursor:grab}
+  #cakeWrap:active{cursor:grabbing}
+  #cakeCanvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .tilt{transform-style:preserve-3d;will-change:transform}
+  .wish-card{height:100%;transition:border-color .35s,box-shadow .35s}
+  .wish-card:hover{border-color:#e9d5a1;box-shadow:0 26px 48px rgba(0,0,0,.5)}
+  .letter{background:linear-gradient(170deg,#f8f1de,#efe2c6);color:#33241a;
+    box-shadow:0 34px 70px rgba(0,0,0,.55);position:relative}
+  .letter:before{content:"";position:absolute;inset:12px;border:1px solid rgba(185,138,47,.65);pointer-events:none}
+  @media(max-width:640px){
     body:before{inset:7px}body:after{inset:12px}
-    .balloon{width:46px;height:58px}.b3,.b4{display:none}
-    .candles{gap:24px}
-    .btn-gold,.btn-outline-gold{width:100%;max-width:340px}
-  }
-  @media(prefers-reduced-motion:reduce){
-    *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+    .btn-gold,.btn-ghost{width:100%;max-width:340px}
   }
 </style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
 </head>
-<body>
-<canvas id="confetti"></canvas>
+<body class="font-serif text-ivory">
 
 <div id="opener">
-  <img class="logo-img" src="paultech-logo.png?v=4" alt="PaulTech Software Services">
+  <img class="mb-9" style="width:min(380px,84vw)" src="paultech-logo.png?v=5" alt="PaulTech Software Services">
   <div class="envelope" id="envelope" role="button" aria-label="Open your birthday surprise">
     <div class="env-body"></div><div class="env-flap"></div><div class="seal">D</div>
   </div>
-  <h2>A surprise for you, <em>Ma'am</em></h2>
-  <p>From the PaulTech Team</p>
-  <button class="btn btn-gold mt-4" id="openBtn">Tap to Open</button>
+  <h2 class="mt-9 font-medium" style="font-size:clamp(27px,6vw,40px)">A surprise for you, <em class="text-goldp">Ma'am</em></h2>
+  <p class="mt-3 font-sans text-[11px] tracking-[4.5px] uppercase text-muted">From the PaulTech Team</p>
+  <button class="btn-gold mt-8" id="openBtn">Tap to Open</button>
 </div>
 
-<main>
-  <div class="container text-center px-4 pt-5 pb-5">
-    <img class="logo-img reveal" src="paultech-logo.png?v=4" alt="PaulTech Software Services">
-    <div class="rule reveal"><i></i></div>
-    <div class="kicker reveal">With warmest wishes</div>
-    <h1 class="display reveal">Happy Birthday</h1>
-    <div class="for reveal">to our dear</div>
-    <div class="name reveal">Mrs. Daljeet Paul</div>
-    <div class="reveal"><span class="role">Our HR Manager</span></div>
-    <p class="wish reveal">Wishing you <b>happiness, good health and success</b> always.
+<main class="relative z-[2]">
+  <!-- HERO -->
+  <section class="container mx-auto px-5 pt-14 pb-10 text-center max-w-5xl">
+    <img class="reveal mx-auto" style="width:min(430px,86vw)" src="paultech-logo.png?v=5" alt="PaulTech Software Services">
+    <div class="reveal flex items-center gap-4 justify-center max-w-md mx-auto mt-8">
+      <span class="h-px flex-1" style="background:linear-gradient(90deg,transparent,#b98a2f)"></span>
+      <span class="w-[7px] h-[7px] bg-gold2 rotate-45"></span>
+      <span class="h-px flex-1" style="background:linear-gradient(90deg,#b98a2f,transparent)"></span>
+    </div>
+    <div class="reveal font-sans text-[11px] tracking-[6px] uppercase text-goldp mt-7">With warmest wishes</div>
+    <h1 class="reveal gold-text font-medium leading-[1.02] mt-4" style="font-size:clamp(54px,13vw,112px)">Happy Birthday</h1>
+    <div class="reveal italic text-muted mt-5" style="font-size:clamp(19px,4.6vw,25px)">to our dear</div>
+    <div class="reveal text-white font-medium leading-tight" style="font-size:clamp(40px,10vw,74px);text-shadow:0 6px 26px rgba(0,0,0,.55)">Mrs. Daljeet Paul</div>
+    <div class="reveal"><span class="inline-block mt-6 font-sans text-[11px] tracking-[4.5px] uppercase text-goldp border-y border-gold/70 py-3 px-2">Our HR Manager</span></div>
+    <p class="reveal italic mx-auto mt-8 max-w-2xl leading-[1.75] text-[#e7dcc4]" style="font-size:clamp(17px,4.2vw,21px)">
+      Wishing you <b class="text-goldp font-medium">happiness, good health and success</b> always.
       Thank you for guiding, supporting and inspiring our whole team, every single day.</p>
+  </section>
 
-    <div class="stage reveal" aria-label="Birthday cake">
-      <div class="glow"></div>
-      <div class="balloon b1"></div><div class="balloon b2"></div>
-      <div class="balloon b3"></div><div class="balloon b4"></div>
-      <div class="cake-spin" id="cakeSpin" title="Tap the cake">
-        <div class="candles" id="candles">
-          <div class="candle"><div class="flame"></div></div>
-          <div class="candle"><div class="flame"></div></div>
-          <div class="candle"><div class="flame"></div></div>
-          <div class="candle"><div class="flame"></div></div>
-          <div class="candle"><div class="flame"></div></div>
-        </div>
-        <div class="tier t1"><div class="trim"></div></div>
-        <div class="tier t2"><div class="trim"></div></div>
-        <div class="tier t3"><div class="trim"></div></div>
-        <div class="plate"></div>
-      </div>
-      <div class="cake-shadow" id="cakeShadow"></div>
-    </div>
-    <div class="cake-hint reveal">Cake ghoom raha hai — candles tap karke bujhao</div>
-    <div id="wishMsg">Your wish is on its way, Ma'am.</div>
-    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center align-items-center mt-3 reveal">
-      <button class="btn btn-gold" id="wishBtn">Make a Wish</button>
-      <button class="btn btn-outline-gold" id="relightBtn">Light Again</button>
-      <button class="btn btn-outline-gold" id="musicBtn">Play Music</button>
-    </div>
-
-    <div class="wishes-head mt-5 pt-4 reveal">Three wishes for your year</div>
-    <div class="row g-3 g-md-4 mt-3 justify-content-center">
-      <div class="col-12 col-md-4 reveal"><div class="wish-card">
-        <div class="num">No. I</div><h3>Good Health</h3><div class="line"></div>
-        <p>May your year be filled with strength, peace, and a smile that never fades.</p></div></div>
-      <div class="col-12 col-md-4 reveal"><div class="wish-card">
-        <div class="num">No. II</div><h3>Great Success</h3><div class="line"></div>
-        <p>May every goal you set this year turn into a proud achievement.</p></div></div>
-      <div class="col-12 col-md-4 reveal"><div class="wish-card">
-        <div class="num">No. III</div><h3>Endless Happiness</h3><div class="line"></div>
-        <p>May your kindness return to you multiplied, today and always.</p></div></div>
-    </div>
-
-    <div class="from mt-5 pt-4 reveal">
-      <div class="with">With lots of love and respect,</div>
-      <div class="team mt-2">From <b>PaulTech Team</b></div>
-      <img class="logo-img mt-4" style="width:min(290px,66vw)" src="paultech-logo.png?v=4" alt="PaulTech Software Services">
-    </div>
-    <footer class="mt-5 pb-3 reveal">Happy Birthday, Mrs. Daljeet Paul</footer>
+  <div class="marquee reveal font-sans text-[11px] tracking-[5px] uppercase text-goldp/80">
+    <div class="marquee-track" id="marqueeTrack"></div>
   </div>
+
+  <!-- 3D CAKE -->
+  <section class="container mx-auto px-5 pt-12 pb-8 text-center max-w-5xl">
+    <div class="reveal font-sans text-[11px] tracking-[6px] uppercase text-goldp">Drag the cake · Tap the candles</div>
+    <div id="cakeWrap" class="reveal mx-auto max-w-[640px]">
+      <canvas id="cakeCanvas"></canvas>
+    </div>
+    <div id="wishMsg" class="italic text-goldp opacity-0" style="font-size:clamp(20px,5vw,26px);min-height:36px">Your wish is on its way, Ma'am.</div>
+    <div class="reveal flex flex-col sm:flex-row gap-3 justify-center items-center mt-4">
+      <button class="btn-gold" id="wishBtn">Make a Wish</button>
+      <button class="btn-ghost" id="relightBtn">Light Again</button>
+      <button class="btn-ghost" id="spinBtn">Spin the Cake</button>
+      <button class="btn-ghost" id="musicBtn">Play Music</button>
+    </div>
+  </section>
+
+  <!-- WISHES -->
+  <section class="container mx-auto px-5 py-14 max-w-6xl">
+    <div class="reveal text-center font-sans text-[11px] tracking-[6px] uppercase text-goldp">Three wishes for your year</div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5 mt-8">
+      <div class="reveal"><div class="wish-card glass tilt rounded p-9 text-center">
+        <div class="italic text-gold2 tracking-[2px]">No. I</div>
+        <h3 class="text-[26px] font-medium mt-4">Good Health</h3>
+        <div class="w-10 h-px bg-gold mx-auto my-5"></div>
+        <p class="italic leading-[1.72] text-[#dccfb2]">May your year be filled with strength, peace, and a smile that never fades.</p>
+      </div></div>
+      <div class="reveal"><div class="wish-card glass tilt rounded p-9 text-center">
+        <div class="italic text-gold2 tracking-[2px]">No. II</div>
+        <h3 class="text-[26px] font-medium mt-4">Great Success</h3>
+        <div class="w-10 h-px bg-gold mx-auto my-5"></div>
+        <p class="italic leading-[1.72] text-[#dccfb2]">May every goal you set this year turn into a proud achievement.</p>
+      </div></div>
+      <div class="reveal"><div class="wish-card glass tilt rounded p-9 text-center">
+        <div class="italic text-gold2 tracking-[2px]">No. III</div>
+        <h3 class="text-[26px] font-medium mt-4">Endless Happiness</h3>
+        <div class="w-10 h-px bg-gold mx-auto my-5"></div>
+        <p class="italic leading-[1.72] text-[#dccfb2]">May your kindness return to you multiplied, today and always.</p>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="container mx-auto px-5 py-10 max-w-3xl">
+    <div class="letter reveal rounded-sm px-7 py-12 sm:px-14 text-center">
+      <div class="font-sans text-[10px] tracking-[5px] uppercase" style="color:#8a641d">A note for you</div>
+      <h3 class="text-[32px] sm:text-[40px] font-medium mt-4" style="color:#4a1220">Dear Daljeet Ma'am,</h3>
+      <p class="italic leading-[1.85] mt-6 text-[17px] sm:text-[19px]">
+        Some people make a workplace feel like a team. You make it feel like a family.
+        Thank you for every guidance, every encouragement, and every smile you bring to PaulTech.
+        Today, we celebrate you.</p>
+      <p class="italic mt-7 text-[18px]" style="color:#641a2c">Happy Birthday, Ma'am.</p>
+      <div class="font-sans text-[10px] tracking-[4px] uppercase mt-8" style="color:#8a641d">— The PaulTech Team</div>
+    </div>
+  </section>
+
+  <!-- FINALE -->
+  <section class="container mx-auto px-5 pt-12 pb-16 text-center max-w-5xl">
+    <div class="reveal italic text-muted text-xl">With lots of love and respect,</div>
+    <div class="reveal text-white font-medium mt-3" style="font-size:clamp(34px,8.5vw,56px)">From <span class="text-goldp">PaulTech Team</span></div>
+    <img class="reveal mx-auto mt-9" style="width:min(320px,72vw)" src="paultech-logo.png?v=5" alt="PaulTech Software Services">
+    <div class="reveal mt-10"><button class="btn-gold" id="celebrateBtn">Celebrate Again</button></div>
+    <footer class="reveal font-sans text-[10px] tracking-[4px] uppercase text-muted/60 mt-14 pb-4">Happy Birthday, Mrs. Daljeet Paul</footer>
+  </section>
 </main>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
 <script>
 (function(){
   "use strict";
+  gsap.registerPlugin(ScrollTrigger);
   var GOLD=['#b98a2f','#d9b45c','#e9d5a1','#641a2c','#f6efe1'];
-
-  /* sparkles */
-  for(var i=0;i<26;i++){
-    var s=document.createElement('div');s.className='sparkle';
-    s.style.left=(Math.random()*100)+'vw';s.style.top=(Math.random()*100)+'vh';
-    document.body.appendChild(s);
-    gsap.to(s,{opacity:.9,scale:1.8,duration:1+Math.random()*1.6,yoyo:true,repeat:-1,
-      delay:Math.random()*2,ease:'sine.inOut'});
-    gsap.to(s,{y:'-=46',duration:5+Math.random()*5,yoyo:true,repeat:-1,ease:'sine.inOut'});
-  }
-
-  /* envelope + balloons idle animation */
+  var track=document.getElementById('marqueeTrack');
+  var phrase='Happy Birthday Mrs. Daljeet Paul &nbsp;◆&nbsp; Our HR Manager &nbsp;◆&nbsp; From PaulTech Team &nbsp;◆&nbsp; ';
+  track.innerHTML=phrase.repeat(6);
   gsap.to('#envelope',{y:-12,rotation:-1.2,duration:2.2,yoyo:true,repeat:-1,ease:'sine.inOut'});
-  gsap.utils.toArray('.balloon').forEach(function(b,i){
-    gsap.to(b,{y:-18-i*3,rotation:i%2?3:-3,duration:2.4+i*.45,yoyo:true,repeat:-1,ease:'sine.inOut'});
+
+  /* tilt cards */
+  document.querySelectorAll('.tilt').forEach(function(card){
+    function move(x,y){
+      var r=card.getBoundingClientRect();
+      var px=(x-r.left)/r.width-.5, py=(y-r.top)/r.height-.5;
+      gsap.to(card,{rotationY:px*14,rotationX:-py*12,transformPerspective:800,duration:.5,ease:'power2.out'});
+    }
+    card.addEventListener('pointermove',function(e){move(e.clientX,e.clientY)});
+    card.addEventListener('pointerleave',function(){
+      gsap.to(card,{rotationY:0,rotationX:0,duration:.7,ease:'power3.out'});});
   });
 
-  /* rotating cake: gentle 3D sway + bob, full spin on tap */
-  var spin=gsap.to('#cakeSpin',{rotationY:26,duration:3.2,yoyo:true,repeat:-1,ease:'sine.inOut'});
-  gsap.to('#cakeSpin',{y:-12,duration:2.6,yoyo:true,repeat:-1,ease:'sine.inOut'});
-  gsap.to('#cakeShadow',{scaleX:.82,opacity:.65,duration:2.6,yoyo:true,repeat:-1,ease:'sine.inOut'});
-  var spinning=false;
-  document.getElementById('cakeSpin').addEventListener('click',function(e){
-    if(e.target.closest('.candle')||spinning)return;
-    spinning=true;spin.pause();
-    gsap.to('#cakeSpin',{rotationY:'+=360',duration:1.5,ease:'power3.inOut',
-      onComplete:function(){spinning=false;spin.invalidate().restart();}});
-    confetti({particleCount:70,spread:75,origin:{y:.62},colors:GOLD});
-  });
-
-  /* music: Happy Birthday generated with WebAudio */
+  /* music */
   var audio=null,playing=false;
   var NOTES={G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99};
   var SONG=[['G4',.75],['G4',.25],['A4',1],['G4',1],['C5',1],['B4',1.75],['',.25],
@@ -300,10 +238,12 @@
   document.getElementById('musicBtn').addEventListener('click',playMusic);
 
   function celebrate(){
-    confetti({particleCount:150,spread:100,origin:{y:.35},colors:GOLD});
-    setTimeout(function(){confetti({particleCount:80,angle:60,spread:70,origin:{x:0,y:.6},colors:GOLD})},280);
-    setTimeout(function(){confetti({particleCount:80,angle:120,spread:70,origin:{x:1,y:.6},colors:GOLD})},520);
+    confetti({particleCount:160,spread:105,origin:{y:.35},colors:GOLD});
+    setTimeout(function(){confetti({particleCount:85,angle:60,spread:72,origin:{x:0,y:.6},colors:GOLD})},280);
+    setTimeout(function(){confetti({particleCount:85,angle:120,spread:72,origin:{x:1,y:.6},colors:GOLD})},520);
   }
+  document.getElementById('celebrateBtn').addEventListener('click',celebrate);
+  window.__celebrate=celebrate;
 
   var opened=false;
   function openSurprise(){
@@ -313,32 +253,190 @@
     setTimeout(function(){
       document.getElementById('opener').classList.add('gone');
       document.body.classList.add('opened');
-      gsap.fromTo('.reveal',{opacity:0,y:34},{opacity:1,y:0,duration:1,stagger:.13,ease:'power3.out'});
+      gsap.utils.toArray('.reveal').forEach(function(el){
+        gsap.fromTo(el,{opacity:0,y:38},{opacity:1,y:0,duration:1,ease:'power3.out',
+          scrollTrigger:{trigger:el,start:'top 92%',once:true}});
+      });
+      ScrollTrigger.refresh();
     },850);
   }
   document.getElementById('openBtn').addEventListener('click',openSurprise);
   document.getElementById('envelope').addEventListener('click',openSurprise);
-
-  var candles=[].slice.call(document.querySelectorAll('.candle'));
-  var msg=document.getElementById('wishMsg');
-  function checkAllOut(){
-    if(candles.every(function(c){return c.classList.contains('out')})){
-      gsap.fromTo(msg,{opacity:0,y:12},{opacity:1,y:0,duration:.8,ease:'power3.out'});
-      celebrate();
-      gsap.fromTo('#cakeSpin',{scale:1},{scale:1.05,duration:.35,yoyo:true,repeat:1,ease:'sine.inOut'});
-    }
-  }
-  candles.forEach(function(c){c.addEventListener('click',function(){
-    c.classList.add('out');checkAllOut();});});
-  document.getElementById('wishBtn').addEventListener('click',function(){
-    candles.forEach(function(c,i){setTimeout(function(){c.classList.add('out');checkAllOut();},i*260);});
-  });
-  document.getElementById('relightBtn').addEventListener('click',function(){
-    candles.forEach(function(c){c.classList.remove('out')});
-    gsap.to(msg,{opacity:0,duration:.4});
-    confetti({particleCount:45,spread:70,origin:{y:.6},colors:GOLD});
-  });
 })();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+
+const wrap=document.getElementById('cakeWrap');
+const canvas=document.getElementById('cakeCanvas');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(42,1,.1,100);
+camera.position.set(0,3.4,10.5);
+camera.lookAt(0,1.5,0);
+
+scene.add(new THREE.AmbientLight(0xfff2d8,.85));
+const key=new THREE.DirectionalLight(0xffffff,1.6);key.position.set(5,9,6);scene.add(key);
+const rim=new THREE.PointLight(0xd9b45c,26,30);rim.position.set(-6,4,-4);scene.add(rim);
+const flameLight=new THREE.PointLight(0xffa63e,14,12);flameLight.position.set(0,4.4,1.2);scene.add(flameLight);
+
+const cake=new THREE.Group();scene.add(cake);
+const mat=(c,r=.55,m=.08)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});
+const goldMat=mat(0xc9a227,.28,.75);
+const ivoryMat=mat(0xf6efe1,.42,.02);
+
+function tier(radius,height,y,color){
+  const g=new THREE.Group();
+  const body=new THREE.Mesh(new THREE.CylinderGeometry(radius,radius*1.02,height,72),mat(color,.5,.06));
+  body.position.y=y;g.add(body);
+  const icing=new THREE.Mesh(new THREE.CylinderGeometry(radius*1.015,radius*1.015,.16,72),ivoryMat);
+  icing.position.y=y+height/2-.02;g.add(icing);
+  const trim=new THREE.Mesh(new THREE.TorusGeometry(radius*1.005,.035,14,90),goldMat);
+  trim.rotation.x=Math.PI/2;trim.position.y=y-height/2+.22;g.add(trim);
+  const trim2=trim.clone();trim2.position.y=y-height/2+.36;g.add(trim2);
+  for(let i=0;i<26;i++){
+    const a=i/26*Math.PI*2;
+    const drip=new THREE.Mesh(new THREE.SphereGeometry(.09+((i*37)%10)/90,14,14),ivoryMat);
+    drip.position.set(Math.cos(a)*radius*1.01,y+height/2-.14-((i*53)%10)/38,Math.sin(a)*radius*1.01);
+    drip.scale.y=1.7;g.add(drip);
+    const pearl=new THREE.Mesh(new THREE.SphereGeometry(.055,12,12),goldMat);
+    pearl.position.set(Math.cos(a+.12)*radius*1.02,y-height/2+.62,Math.sin(a+.12)*radius*1.02);
+    g.add(pearl);
+  }
+  cake.add(g);return g;
+}
+tier(2.35,1.15,.58,0x571c2d);
+tier(1.82,1.05,1.68,0x3a2c22);
+tier(1.28,.95,2.68,0x77233a);
+
+const plate=new THREE.Mesh(new THREE.CylinderGeometry(2.95,3.15,.16,72),goldMat);
+plate.position.y=-.08;cake.add(plate);
+const stand=new THREE.Mesh(new THREE.CylinderGeometry(.32,.72,.5,40),goldMat);
+stand.position.y=-.4;cake.add(stand);
+
+/* cherries + gold spheres on top */
+for(let i=0;i<10;i++){
+  const a=i/10*Math.PI*2;
+  const cherry=new THREE.Mesh(new THREE.SphereGeometry(.14,20,20),mat(i%2?0x8e1c44:0xc9a227,.25,.35));
+  cherry.position.set(Math.cos(a)*.92,3.24,Math.sin(a)*.92);cake.add(cherry);
+}
+
+/* candles + flames */
+const flames=[];
+const candlePos=[[0,0],[-.62,.34],[.62,.34],[-.42,-.48],[.42,-.48]];
+candlePos.forEach(([x,z],i)=>{
+  const c=new THREE.Mesh(new THREE.CylinderGeometry(.075,.075,.78,20),
+    mat(i%2?0xe9d5a1:0xf6efe1,.4,.05));
+  c.position.set(x,3.55,z);cake.add(c);
+  const stripe=new THREE.Mesh(new THREE.TorusGeometry(.078,.018,10,24),mat(0x8a641d,.4,.4));
+  stripe.rotation.x=Math.PI/2;stripe.position.set(x,3.42,z);cake.add(stripe);
+  const flame=new THREE.Mesh(new THREE.ConeGeometry(.11,.42,20),
+    new THREE.MeshBasicMaterial({color:0xffb63e,transparent:true,opacity:.95}));
+  flame.position.set(x,4.16,z);cake.add(flame);
+  const core=new THREE.Mesh(new THREE.ConeGeometry(.055,.24,16),
+    new THREE.MeshBasicMaterial({color:0xfff3c4}));
+  core.position.set(x,4.1,z);cake.add(core);
+  flames.push({flame,core,lit:true,phase:i*1.7});
+});
+
+/* balloons */
+const balloons=[];
+[[ -3.6,3.1,-1.4,0x641a2c],[3.6,3.5,-1.2,0xb98a2f],[-3.1,1.6,-2.2,0xcdbfa4],[3.15,1.8,-2.3,0x4a1220]]
+.forEach(([x,y,z,c],i)=>{
+  const b=new THREE.Group();
+  const body=new THREE.Mesh(new THREE.SphereGeometry(.62,36,36),mat(c,.32,.18));
+  body.scale.y=1.18;b.add(body);
+  const knot=new THREE.Mesh(new THREE.ConeGeometry(.09,.16,14),mat(c,.4,.1));
+  knot.rotation.x=Math.PI;knot.position.y=-.8;b.add(knot);
+  const pts=[];for(let j=0;j<=20;j++)pts.push(new THREE.Vector3(Math.sin(j/3.2)*.07,-.86-j*.07,0));
+  const string=new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),
+    new THREE.LineBasicMaterial({color:0xe9d5a1,transparent:true,opacity:.55}));
+  b.add(string);
+  b.position.set(x,y,z);scene.add(b);
+  balloons.push({b,y,phase:i*1.9});
+});
+
+/* gold particles */
+const pGeo=new THREE.BufferGeometry();
+const pCount=420,pPos=new Float32Array(pCount*3);
+for(let i=0;i<pCount;i++){
+  pPos[i*3]=(Math.random()-.5)*15;pPos[i*3+1]=Math.random()*8-1;pPos[i*3+2]=(Math.random()-.5)*8-1;
+}
+pGeo.setAttribute('position',new THREE.BufferAttribute(pPos,3));
+const particles=new THREE.Points(pGeo,new THREE.PointsMaterial({
+  color:0xd9b45c,size:.045,transparent:true,opacity:.85}));
+scene.add(particles);
+
+function resize(){
+  const w=wrap.clientWidth,h=wrap.clientHeight;
+  renderer.setSize(w,h,false);
+  camera.aspect=w/h;camera.updateProjectionMatrix();
+}
+addEventListener('resize',resize);resize();
+
+/* drag to rotate with inertia */
+let targetRot=.4,vel=.006,dragging=false,lastX=0,moved=0;
+wrap.addEventListener('pointerdown',e=>{dragging=true;lastX=e.clientX;moved=0;wrap.setPointerCapture(e.pointerId)});
+wrap.addEventListener('pointermove',e=>{
+  if(!dragging)return;
+  const dx=e.clientX-lastX;lastX=e.clientX;moved+=Math.abs(dx);
+  targetRot+=dx*.012;vel=dx*.0006;
+});
+wrap.addEventListener('pointerup',e=>{
+  dragging=false;
+  if(moved<6) blowOne();
+});
+let spinBoost=0;
+document.getElementById('spinBtn').addEventListener('click',()=>{spinBoost=.22;window.__celebrate&&window.__celebrate();});
+
+const msg=document.getElementById('wishMsg');
+function checkAllOut(){
+  if(flames.every(f=>!f.lit)){
+    gsap.fromTo(msg,{opacity:0,y:12},{opacity:1,y:0,duration:.8,ease:'power3.out'});
+    window.__celebrate&&window.__celebrate();
+    spinBoost=.18;
+  }
+}
+function blowOne(){
+  const f=flames.find(f=>f.lit);
+  if(f){f.lit=false;checkAllOut();}
+}
+document.getElementById('wishBtn').addEventListener('click',()=>{
+  flames.forEach((f,i)=>setTimeout(()=>{f.lit=false;checkAllOut();},i*260));
+});
+document.getElementById('relightBtn').addEventListener('click',()=>{
+  flames.forEach(f=>f.lit=true);
+  gsap.to(msg,{opacity:0,duration:.4});
+});
+
+const clock=new THREE.Clock();
+function animate(){
+  requestAnimationFrame(animate);
+  const t=clock.getElapsedTime();
+  if(!dragging){targetRot+=vel+spinBoost;vel+=(.006-vel)*.02;spinBoost*=.965;}
+  cake.rotation.y+=(targetRot-cake.rotation.y)*.08;
+  cake.position.y=Math.sin(t*1.25)*.14;
+  cake.rotation.z=Math.sin(t*.8)*.012;
+  flames.forEach(f=>{
+    const target=f.lit?1:0;
+    const s=f.flame.scale.y+(target-f.flame.scale.y)*.16;
+    const flick=1+Math.sin(t*13+f.phase)*.13;
+    f.flame.scale.set(s,s*flick,s);
+    f.core.scale.set(s,s*flick,s);
+    f.flame.visible=f.core.visible=s>.03;
+  });
+  flameLight.intensity=12+Math.sin(t*11)*3.2;
+  balloons.forEach(({b,y,phase})=>{
+    b.position.y=y+Math.sin(t*1.15+phase)*.28;
+    b.rotation.z=Math.sin(t*.9+phase)*.07;
+  });
+  particles.rotation.y=t*.035;
+  particles.position.y=Math.sin(t*.5)*.18;
+  renderer.render(scene,camera);
+}
+animate();
 </script>
 </body>
 </html>
